@@ -5,27 +5,15 @@ JenScript is a JavaScript SVG Chart library
 ## How to create JenScript Chart?
 
 ```javascript
-var view = new JenScript.View({
+        //view is the end chart view
+        var view = new JenScript.View({
 		name : 'container',
 		width : 300,
 		height : 200,
 		holders : 20,
 	});
 	
-	var bg1 = new JenScript.GradientViewBackground();
-	view.addViewBackground(bg1);
-	var textureBackground = new JenScript.TexturedViewBackground({
-		opacity : 0.3,
-		texture : JenScript.Texture.getTriangleCarbonFiber(),
-		strokeColor : 'cyan',
-		strokeWidth : 2,
-		cornerRadius : 0
-	});
-	view.addViewBackground(textureBackground);
-
-	var gloss = new JenScript.GlossViewForeground();
-	view.addViewForeground(gloss);
-
+        //projection, here is linear projection
 	var proj = new JenScript.LinearProjection({
 		name : "proj",
 		paintMode : 'ACTIVE',
@@ -35,7 +23,8 @@ var view = new JenScript.View({
 		maxY : 1000
 	});
 	view.registerProjection(proj);
-
+        
+        //the very simple plugin, the view device outline
 	var outline = new JenScript.DeviceOutlinePlugin({
 		color : JenScript.RosePalette.AEGEANBLUE
 	});
