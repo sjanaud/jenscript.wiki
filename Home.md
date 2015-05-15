@@ -5,7 +5,7 @@ JenScript is a JavaScript SVG Chart library
 ## How to create JenScript Chart?
 
 ```javascript
-        //view is the end chart view
+	//view is the end chart view
 	var view = new JenScript.View({
 		name : 'container',
 		width : 300,
@@ -13,7 +13,7 @@ JenScript is a JavaScript SVG Chart library
 		holders : 20,
 	});
 	
-        //projection, here is linear projection
+	//projection, here is linear projection
 	var proj = new JenScript.LinearProjection({
 		name : "proj",
 		paintMode : 'ACTIVE',
@@ -24,7 +24,7 @@ JenScript is a JavaScript SVG Chart library
 	});
 	view.registerProjection(proj);
         
-        //the very simple plugin, the view device outline
+	//the very simple plugin, the view device outline
 	var outline = new JenScript.DeviceOutlinePlugin({
 		color : JenScript.RosePalette.AEGEANBLUE
 	});
