@@ -6,7 +6,7 @@ JenScript is a JavaScript SVG Chart library
 
 ```javascript
         //view is the end chart view
-        var view = new JenScript.View({
+       var view = new JenScript.View({
 		name : 'container',
 		width : 300,
 		height : 200,
