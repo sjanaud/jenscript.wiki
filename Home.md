@@ -37,11 +37,11 @@ JenScript is a JavaScript SVG Chart library
 Catalog is the samples charts views made with jenscript. You can browse online website [Catalog] (https://www.jensoftapi.com/site/framework/jenscript) or you can run catalog out of the box.
 
 Check out project, install node project 
-   
-    npm install http-server -g
+
+    $ npm install
 
 Run http server from home directory
 
-    http-server -p 8008
+    $ http-server -p 8008
 
 and open browser at [http://localhost:8008/catalog](http://localhost:8008/catalog)
