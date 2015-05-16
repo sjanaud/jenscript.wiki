@@ -44,4 +44,4 @@ Run http server from home directory
 
     http-server -p 8008
 
-and open browser at (http://localhost:8008/catalog)
+and open browser at [http://localhost:8008/catalog]
