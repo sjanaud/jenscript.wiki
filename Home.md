@@ -1,5 +1,8 @@
 ##JenScript
 
+[JenScript Blog & Resources](http://jenscript.io)
+
+
 JenScript is a JavaScript SVG Chart library
 
 ## How to create JenScript Chart?
